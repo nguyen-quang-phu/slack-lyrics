@@ -4,6 +4,12 @@ A spotatui plugin that sets your Slack status to the lyric line being sung right
 (:headphones: + the line). If a song has no synced lyrics it shows `Song — Artist`;
 when paused it shows `⏸ Song — Artist`.
 
+## Install
+
+```bash
+spotatui plugin add nguyen-quang-phu/slack-lyrics
+```
+
 ## Setup
 
 1. Create a Slack app at https://api.slack.com/apps → *OAuth & Permissions* → add **User Token Scopes**
